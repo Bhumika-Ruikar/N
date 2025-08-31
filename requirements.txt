@@ -1,0 +1,12 @@
+pandas
+pyarrow
+ntscraper
+vaderSentiment
+scikit-learn
+matplotlib
+seaborn
+numpy
+tqdm
+pre-commit
+black
+pytest

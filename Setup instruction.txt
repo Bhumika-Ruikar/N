@@ -1,0 +1,7 @@
+ python -m pip install --upgrade pip
+pip install ntscraper
+Pip install vaderSentiment
+pip install scikit-learn
+Pip install Seaborn
+
+Run: python -m src.main
